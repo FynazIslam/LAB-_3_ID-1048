@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio Services</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Poppins", sans-serif;
+    }
+
+    body {
+      background: #59a1fa;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      padding: 40px 0;
+    }
+
+    .services {
+      width: 90%;
+      max-width: 1200px;
+      text-align: center;
+    }
+
+    .services h2 {
+      font-size: 2.5rem;
+      margin-bottom: 50px;
+      color: #333;
+      font-weight: 600;
+    }
+
+    .service-container {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 60px;
+      justify-content: center;
+    }
+
+    .service-box {
+      background: linear-gradient(145deg, #ffffff, #dfe7f2);
+      padding: 35px 20px;
+      border-radius: 20px;
+      width: 300px;
+      text-align: center;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+      transition: all 0.4s ease;
+    }
+
+    .service-box:hover {
+      transform: translateY(-15px) scale(1.05);
+      box-shadow: 0 15px 30px rgba(0,0,0,0.2);
+    }
+
+    .service-box img {
+      width: 80px;
+      margin-bottom: 25px;
+    }
+
+    .service-box h3 {
+      font-size: 1.5rem;
+      color: #1b1b1b;
+      margin-bottom: 15px;
+    }
+
+    .service-box p {
+      font-size: 1rem;
+      color: #555;
+      margin-bottom: 30px;
+      line-height: 1.6;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 10px 25px;
+      background: linear-gradient(90deg, #6a11cb, #2575fc);
+      color: white;
+      border-radius: 30px;
+      text-decoration: none;
+      font-weight: 500;
+      transition: all 0.3s ease;
+    }
+
+    .btn:hover {
+      background: linear-gradient(90deg, #2575fc, #6a11cb);
+      transform: scale(1.05);
+    }
+
+  </style>
+</head>
+<body>
+
+  <section class="services">
+    <h2>Our Services</h2>
+
+    <div class="service-container">
+
+      <div class="service-box">
+        <img src="https://cdn-icons-png.flaticon.com/512/1006/1006771.png" alt="Web Development">
+        <h3>Web Development</h3>
+        <p>Build modern, fast, and responsive websites with clean design and efficient code.</p>
+        <a href="#" class="btn">Learn More</a>
+      </div>
+
+      <div class="service-box">
+        <img src="https://cdn-icons-png.flaticon.com/512/1821/1821641.png" alt="UX/UI Design">
+        <h3>UX/UI Design</h3>
+        <p>Create engaging user experiences and beautiful user interfaces that delight users.</p>
+        <a href="#" class="btn">Learn More</a>
+      </div>
+
+      <div class="service-box">
+        <img src="https://cdn-icons-png.flaticon.com/512/919/919851.png" alt="WP Developing">
+        <h3>WP Developing</h3>
+        <p>Develop customized WordPress websites and themes optimized for performance.</p>
+        <a href="#" class="btn">Learn More</a>
+      </div>
+
+      <div class="service-box">
+        <img src="https://cdn-icons-png.flaticon.com/512/2910/2910765.png" alt="SEO Optimization">
+        <h3>SEO Optimization</h3>
+        <p>Improve website rankings and visibility with advanced SEO techniques.</p>
+        <a href="#" class="btn">Learn More</a>
+      </div>
+
+      <div class="service-box">
+        <img src="https://cdn-icons-png.flaticon.com/512/2910/2910766.png" alt="Digital Marketing">
+        <h3>Digital Marketing</h3>
+        <p>Boost your brand with strategic marketing campaigns across all platforms.</p>
+        <a href="#" class="btn">Learn More</a>
+      </div>
+
+    </div>
+  </section>
+
+</body>
+</html>
